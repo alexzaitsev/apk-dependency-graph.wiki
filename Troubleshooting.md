@@ -27,3 +27,5 @@ Exception in thread "main" java.lang.UnsupportedClassVersionError: code/Main : U
 	at java.lang.ClassLoader.loadClass(ClassLoader.java:358)
 	at sun.launcher.LauncherHelper.checkAndLoadMain(LauncherHelper.java:482)
 ```
+
+If you don't know what Java version is running check it with the next command `java -version`.
