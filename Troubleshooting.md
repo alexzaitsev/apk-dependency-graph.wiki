@@ -1,3 +1,5 @@
+If you face with the next error please **update your Java to at least 7**:
+
 ```
 I: Using Apktool 2.2.0 on app-release.apk
 I: Loading resource table...
