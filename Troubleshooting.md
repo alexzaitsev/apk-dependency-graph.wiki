@@ -1,4 +1,4 @@
-'''
+```
 I: Using Apktool 2.2.0 on app-release.apk
 I: Loading resource table...
 I: Decoding AndroidManifest.xml with resources...
@@ -24,4 +24,4 @@ Exception in thread "main" java.lang.UnsupportedClassVersionError: code/Main : U
 	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:308)
 	at java.lang.ClassLoader.loadClass(ClassLoader.java:358)
 	at sun.launcher.LauncherHelper.checkAndLoadMain(LauncherHelper.java:482)
-'''
+```
