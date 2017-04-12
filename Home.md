@@ -17,3 +17,4 @@ To build a graph of your dependencies you only need an apk file.
 4. [root](https://github.com/alexzaitsev/apk-dependency-graph) folder contains `run` scripts and [`ant`](https://github.com/alexzaitsev/apk-dependency-graph/blob/master/build.xml) build config.
 
 _I hope that now you have better understanding of what is going on there :) Don't hesitate to create issues with bugs or questions._
+##### Also we're looking for [contributors](https://github.com/alexzaitsev/apk-dependency-graph/issues?q=is%3Aissue+is%3Aopen+label%3A%22contributors+wanted%22).
