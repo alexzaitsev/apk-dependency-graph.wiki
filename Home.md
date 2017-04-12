@@ -14,6 +14,6 @@ To build a graph of your dependencies you only need an apk file.
 1. [`lib`](https://github.com/alexzaitsev/apk-dependency-graph/tree/master/lib) folder contains `apktool' jar file
 2. [`src`](https://github.com/alexzaitsev/apk-dependency-graph/tree/master/src) folder contains `apk-dependency-graph` source code, [`build`](https://github.com/alexzaitsev/apk-dependency-graph/tree/master/build) folder contains [`apk-dependency-graph`](https://github.com/alexzaitsev/apk-dependency-graph/blob/master/build/jar/apk-dependency-graph.jar) jar file
 3. [`gui`](https://github.com/alexzaitsev/apk-dependency-graph/tree/master/gui) folder contains generated `analyzed.js` file, [`index.html`](https://github.com/alexzaitsev/apk-dependency-graph/blob/master/gui/index.html) to display the graph and other scripts 
-4. [root](https://github.com/alexzaitsev/apk-dependency-graph) folder contains `run` scripts and `ant` build config.
+4. [root](https://github.com/alexzaitsev/apk-dependency-graph) folder contains `run` scripts and [`ant`](https://github.com/alexzaitsev/apk-dependency-graph/blob/master/build.xml) build config.
 
 _I hope that now you have better understanding of what is going on there :) Don't hesitate to create issues with bugs or questions._
